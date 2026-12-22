@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" role="img" aria-label="The seven OSI layers with example protocols and attacks, mapped to the four TCP/IP layers" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="m22d3ee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker><marker id="m4ade80" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="mf472b6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker><marker id="ma78bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker><marker id="m60a5fa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker><marker id="mb6c2d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b6c2d6"/></marker><marker id="mf87171" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker></defs>
+<rect width="1200" height="670" rx="18" fill="#0a1022"/>
+<text x="600.0" y="56" font-size="34" fill="#f1f5f9" text-anchor="middle" font-weight="700">OSI model vs TCP/IP model</text>
+<text x="60" y="108" font-size="22" fill="#b6c2d6" text-anchor="start" font-weight="700">OSI layer</text>
+<text x="340" y="108" font-size="22" fill="#b6c2d6" text-anchor="start" font-weight="700">What lives here</text>
+<text x="640" y="108" font-size="22" fill="#b6c2d6" text-anchor="start" font-weight="700">Example attack</text>
+<text x="950" y="108" font-size="22" fill="#b6c2d6" text-anchor="start" font-weight="700">TCP/IP layer</text>
+<rect x="50" y="124" width="860" height="60" rx="12" fill="#111a33" stroke="#f472b6" stroke-width="2"/>
+<text x="70" y="162" font-size="23" fill="#f472b6" text-anchor="start" font-weight="700">7  Application</text>
+<text x="340" y="162" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">HTTP, DNS, SSH</text>
+<text x="640" y="162" font-size="21" fill="#f87171" text-anchor="start" font-weight="400">SQL injection, phishing</text>
+<rect x="50" y="194" width="860" height="60" rx="12" fill="#111a33" stroke="#f472b6" stroke-width="2"/>
+<text x="70" y="232" font-size="23" fill="#f472b6" text-anchor="start" font-weight="700">6  Presentation</text>
+<text x="340" y="232" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">TLS, encoding</text>
+<text x="640" y="232" font-size="21" fill="#f87171" text-anchor="start" font-weight="400">Weak encryption</text>
+<rect x="50" y="264" width="860" height="60" rx="12" fill="#111a33" stroke="#f472b6" stroke-width="2"/>
+<text x="70" y="302" font-size="23" fill="#f472b6" text-anchor="start" font-weight="700">5  Session</text>
+<text x="340" y="302" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">Sessions, RPC</text>
+<text x="640" y="302" font-size="21" fill="#f87171" text-anchor="start" font-weight="400">Session hijacking</text>
+<rect x="50" y="334" width="860" height="60" rx="12" fill="#111a33" stroke="#fbbf24" stroke-width="2"/>
+<text x="70" y="372" font-size="23" fill="#fbbf24" text-anchor="start" font-weight="700">4  Transport</text>
+<text x="340" y="372" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">TCP, UDP, ports</text>
+<text x="640" y="372" font-size="21" fill="#f87171" text-anchor="start" font-weight="400">Port scan, SYN flood</text>
+<rect x="50" y="404" width="860" height="60" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="70" y="442" font-size="23" fill="#4ade80" text-anchor="start" font-weight="700">3  Network</text>
+<text x="340" y="442" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">IP, ICMP, routers</text>
+<text x="640" y="442" font-size="21" fill="#f87171" text-anchor="start" font-weight="400">IP spoofing</text>
+<rect x="50" y="474" width="860" height="60" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="70" y="512" font-size="23" fill="#22d3ee" text-anchor="start" font-weight="700">2  Data Link</text>
+<text x="340" y="512" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">Ethernet, MAC, switches</text>
+<text x="640" y="512" font-size="21" fill="#f87171" text-anchor="start" font-weight="400">ARP spoofing</text>
+<rect x="50" y="544" width="860" height="60" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="70" y="582" font-size="23" fill="#22d3ee" text-anchor="start" font-weight="700">1  Physical</text>
+<text x="340" y="582" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">Cables, Wi-Fi radio</text>
+<text x="640" y="582" font-size="21" fill="#f87171" text-anchor="start" font-weight="400">Cable tapping, jamming</text>
+<rect x="940" y="124" width="210" height="200" rx="12" fill="#111a33" stroke="#f472b6" stroke-width="2"/>
+<text x="1045" y="232.0" font-size="23" fill="#f472b6" text-anchor="middle" font-weight="700">Application</text>
+<rect x="940" y="334" width="210" height="60" rx="12" fill="#111a33" stroke="#fbbf24" stroke-width="2"/>
+<text x="1045" y="372.0" font-size="23" fill="#fbbf24" text-anchor="middle" font-weight="700">Transport</text>
+<rect x="940" y="404" width="210" height="60" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="1045" y="442.0" font-size="23" fill="#4ade80" text-anchor="middle" font-weight="700">Internet</text>
+<rect x="940" y="474" width="210" height="130" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="1045" y="547.0" font-size="23" fill="#22d3ee" text-anchor="middle" font-weight="700">Link</text>
+<text x="600" y="646" font-size="21" fill="#b6c2d6" text-anchor="middle" font-weight="400">Data goes DOWN the layers when you send, and back UP when you receive.</text>
+</svg>

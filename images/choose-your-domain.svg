@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Match what you enjoy to a cybersecurity domain" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="m22d3ee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker><marker id="m4ade80" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="mf472b6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker><marker id="ma78bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker><marker id="m60a5fa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker><marker id="mb6c2d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b6c2d6"/></marker><marker id="mf87171" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker></defs>
+<rect width="1200" height="600" rx="18" fill="#0a1022"/>
+<text x="600.0" y="56" font-size="34" fill="#f1f5f9" text-anchor="middle" font-weight="700">Which domain fits you?</text>
+<text x="330" y="110" font-size="23" fill="#b6c2d6" text-anchor="middle" font-weight="700">What do you enjoy?</text>
+<text x="900" y="110" font-size="23" fill="#b6c2d6" text-anchor="middle" font-weight="700">Start here</text>
+<rect x="60" y="128" width="560" height="62" rx="12" fill="#111a33" stroke="#475569" stroke-width="2"/>
+<text x="84" y="167" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="400">Breaking into systems, solving machines</text>
+<path d="M624 159L716 159" stroke="#4ade80" stroke-width="3" fill="none" marker-end="url(#m4ade80)"/>
+<rect x="720" y="128" width="420" height="62" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="930" y="167" font-size="24" fill="#4ade80" text-anchor="middle" font-weight="700">Penetration Testing</text>
+<rect x="60" y="204" width="560" height="62" rx="12" fill="#111a33" stroke="#475569" stroke-width="2"/>
+<text x="84" y="243" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="400">Finding flaws in websites and APIs</text>
+<path d="M624 235L716 235" stroke="#4ade80" stroke-width="3" fill="none" marker-end="url(#m4ade80)"/>
+<rect x="720" y="204" width="420" height="62" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="930" y="243" font-size="24" fill="#4ade80" text-anchor="middle" font-weight="700">Web Security / Bug Bounty</text>
+<rect x="60" y="280" width="560" height="62" rx="12" fill="#111a33" stroke="#475569" stroke-width="2"/>
+<text x="84" y="319" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="400">Investigating alerts, spotting patterns</text>
+<path d="M624 311L716 311" stroke="#60a5fa" stroke-width="3" fill="none" marker-end="url(#m60a5fa)"/>
+<rect x="720" y="280" width="420" height="62" rx="12" fill="#111a33" stroke="#60a5fa" stroke-width="2"/>
+<text x="930" y="319" font-size="24" fill="#60a5fa" text-anchor="middle" font-weight="700">SOC &amp; Blue Team</text>
+<rect x="60" y="356" width="560" height="62" rx="12" fill="#111a33" stroke="#475569" stroke-width="2"/>
+<text x="84" y="395" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="400">Building and automating infrastructure</text>
+<path d="M624 387L716 387" stroke="#fbbf24" stroke-width="3" fill="none" marker-end="url(#mfbbf24)"/>
+<rect x="720" y="356" width="420" height="62" rx="12" fill="#111a33" stroke="#fbbf24" stroke-width="2"/>
+<text x="930" y="395" font-size="24" fill="#fbbf24" text-anchor="middle" font-weight="700">Cloud Security</text>
+<rect x="60" y="432" width="560" height="62" rx="12" fill="#111a33" stroke="#475569" stroke-width="2"/>
+<text x="84" y="471" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="400">Taking programs apart to see how they work</text>
+<path d="M624 463L716 463" stroke="#a78bfa" stroke-width="3" fill="none" marker-end="url(#ma78bfa)"/>
+<rect x="720" y="432" width="420" height="62" rx="12" fill="#111a33" stroke="#a78bfa" stroke-width="2"/>
+<text x="930" y="471" font-size="24" fill="#a78bfa" text-anchor="middle" font-weight="700">Malware / Reversing</text>
+<rect x="60" y="508" width="560" height="62" rx="12" fill="#111a33" stroke="#475569" stroke-width="2"/>
+<text x="84" y="547" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="400">Reconstructing what happened, step by step</text>
+<path d="M624 539L716 539" stroke="#f472b6" stroke-width="3" fill="none" marker-end="url(#mf472b6)"/>
+<rect x="720" y="508" width="420" height="62" rx="12" fill="#111a33" stroke="#f472b6" stroke-width="2"/>
+<text x="930" y="547" font-size="24" fill="#f472b6" text-anchor="middle" font-weight="700">Digital Forensics</text>
+</svg>
