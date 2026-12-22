@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="CIA triad with examples, and comparison of encoding, encryption and hashing" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="m22d3ee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker><marker id="m4ade80" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="mf472b6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker><marker id="ma78bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker><marker id="m60a5fa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker><marker id="mb6c2d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b6c2d6"/></marker><marker id="mf87171" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker></defs>
+<rect width="1200" height="620" rx="18" fill="#0a1022"/>
+<text x="600.0" y="56" font-size="34" fill="#f1f5f9" text-anchor="middle" font-weight="700">The two ideas behind everything in security</text>
+<text x="60" y="106" font-size="23" fill="#22d3ee" text-anchor="start" font-weight="700">CIA triad: what we protect</text>
+<rect x="60" y="124" width="345" height="130" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="232" y="162" font-size="24" fill="#22d3ee" text-anchor="middle" font-weight="700">Confidentiality</text>
+<text x="232" y="196" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">Only the right people can read it</text>
+<text x="232" y="228" font-size="20" fill="#f87171" text-anchor="middle" font-weight="400">Broken by: a data leak</text>
+<rect x="425" y="124" width="345" height="130" rx="12" fill="#111a33" stroke="#fbbf24" stroke-width="2"/>
+<text x="597" y="162" font-size="24" fill="#fbbf24" text-anchor="middle" font-weight="700">Integrity</text>
+<text x="597" y="196" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">Nobody changed it secretly</text>
+<text x="597" y="228" font-size="20" fill="#f87171" text-anchor="middle" font-weight="400">Broken by: tampering</text>
+<rect x="790" y="124" width="345" height="130" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="962" y="162" font-size="24" fill="#4ade80" text-anchor="middle" font-weight="700">Availability</text>
+<text x="962" y="196" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">It works when you need it</text>
+<text x="962" y="228" font-size="20" fill="#f87171" text-anchor="middle" font-weight="400">Broken by: ransomware, DDoS</text>
+<text x="60" y="306" font-size="23" fill="#a78bfa" text-anchor="start" font-weight="700">Encoding, encryption and hashing are NOT the same</text>
+<rect x="60" y="324" width="1075" height="80" rx="12" fill="#111a33" stroke="#f87171" stroke-width="2"/>
+<text x="84" y="373" font-size="23" fill="#f87171" text-anchor="start" font-weight="700">Encoding (Base64)</text>
+<text x="350" y="373" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" xml:space="preserve">hello  →  aGVsbG8=</text>
+<text x="735" y="373" font-size="21" fill="#b6c2d6" text-anchor="start" font-weight="400">Anyone can reverse it. Zero security.</text>
+<rect x="60" y="416" width="1075" height="80" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="84" y="465" font-size="23" fill="#4ade80" text-anchor="start" font-weight="700">Encryption (AES)</text>
+<text x="350" y="465" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" xml:space="preserve">hello + key  ↔  x9$kQ2..</text>
+<text x="735" y="465" font-size="21" fill="#b6c2d6" text-anchor="start" font-weight="400">Reversible, but only with the key.</text>
+<rect x="60" y="508" width="1075" height="80" rx="12" fill="#111a33" stroke="#a78bfa" stroke-width="2"/>
+<text x="84" y="557" font-size="23" fill="#a78bfa" text-anchor="start" font-weight="700">Hashing (SHA-256)</text>
+<text x="350" y="557" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" xml:space="preserve">hello  →  2cf24dba5fb0..</text>
+<text x="735" y="557" font-size="21" fill="#b6c2d6" text-anchor="start" font-weight="400">One way. Used to check, not to hide.</text>
+</svg>

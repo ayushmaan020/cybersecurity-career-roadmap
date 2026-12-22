@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Host computer running a hypervisor with Kali attacker VM and vulnerable target VMs on an isolated host-only network" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="m22d3ee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker><marker id="m4ade80" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="mf472b6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker><marker id="ma78bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker><marker id="m60a5fa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker><marker id="mb6c2d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b6c2d6"/></marker><marker id="mf87171" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker></defs>
+<rect width="1200" height="560" rx="18" fill="#0a1022"/>
+<text x="600.0" y="56" font-size="34" fill="#f1f5f9" text-anchor="middle" font-weight="700">A free, safe home lab</text>
+<rect x="40" y="90" width="1120" height="350" rx="12" fill="#0e1730" stroke="#60a5fa" stroke-width="2"/>
+<text x="64" y="126" font-size="23" fill="#60a5fa" text-anchor="start" font-weight="700">Your computer (host) running VirtualBox</text>
+<rect x="70" y="150" width="1060" height="265" rx="12" fill="#0a1022" stroke="#fbbf24" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="94" y="186" font-size="21" fill="#fbbf24" text-anchor="start" font-weight="700">Host-only network: no route to the internet or your home Wi-Fi</text>
+<rect x="100" y="225" width="290" height="150" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="245.0" y="280.5" font-size="23" fill="#4ade80" text-anchor="middle" font-weight="700">Kali Linux</text>
+<text x="245.0" y="310.5" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">your attack machine</text>
+<text x="245.0" y="338.5" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">Nmap, Burp, Wireshark</text>
+<rect x="560" y="210" width="250" height="85" rx="12" fill="#111a33" stroke="#f87171" stroke-width="2"/>
+<text x="685.0" y="247.0" font-size="23" fill="#f87171" text-anchor="middle" font-weight="700">Web target</text>
+<text x="685.0" y="277.0" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">Juice Shop / DVWA</text>
+<rect x="560" y="312" width="250" height="85" rx="12" fill="#111a33" stroke="#f87171" stroke-width="2"/>
+<text x="685.0" y="349.0" font-size="23" fill="#f87171" text-anchor="middle" font-weight="700">Linux target</text>
+<text x="685.0" y="379.0" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">a VulnHub machine</text>
+<rect x="850" y="210" width="250" height="187" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="975.0" y="270.0" font-size="23" fill="#22d3ee" text-anchor="middle" font-weight="700">Monitoring</text>
+<text x="975.0" y="300.0" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">Wazuh or Splunk</text>
+<text x="975.0" y="328.0" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">see your own</text>
+<text x="975.0" y="356.0" font-size="20" fill="#f1f5f9" text-anchor="middle" font-weight="400">attack in the logs</text>
+<path d="M392 280L556 252" stroke="#4ade80" stroke-width="3" fill="none" marker-end="url(#m4ade80)"/>
+<path d="M392 320L556 352" stroke="#4ade80" stroke-width="3" fill="none" marker-end="url(#m4ade80)"/>
+<path d="M812 252L846 270" stroke="#22d3ee" stroke-width="3" fill="none" marker-end="url(#m22d3ee)"/>
+<path d="M812 354L846 336" stroke="#22d3ee" stroke-width="3" fill="none" marker-end="url(#m22d3ee)"/>
+<text x="60" y="484" font-size="22" fill="#4ade80" text-anchor="start" font-weight="700">Low on RAM?</text>
+<text x="215" y="484" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">With 8 GB, run one target at a time, or use browser labs like TryHackMe.</text>
+<text x="60" y="524" font-size="22" fill="#4ade80" text-anchor="start" font-weight="700">Before you start:</text>
+<text x="245" y="524" font-size="21" fill="#f1f5f9" text-anchor="start" font-weight="400">take a snapshot of every VM, so any mistake is one click to undo.</text>
+</svg>

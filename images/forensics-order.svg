@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Order of volatility from most volatile to least, with the forensic workflow" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="m22d3ee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker><marker id="m4ade80" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="mf472b6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker><marker id="ma78bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker><marker id="m60a5fa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker><marker id="mb6c2d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b6c2d6"/></marker><marker id="mf87171" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker></defs>
+<rect width="1200" height="560" rx="18" fill="#0a1022"/>
+<text x="600.0" y="56" font-size="34" fill="#f1f5f9" text-anchor="middle" font-weight="700">Collect evidence in this order</text>
+<rect x="50" y="95" width="1100" height="68" rx="12" fill="#111a33" stroke="#f87171" stroke-width="2"/>
+<text x="74" y="138" font-size="23" fill="#f87171" text-anchor="start" font-weight="700">1  Memory (RAM)</text>
+<text x="400" y="137" font-size="20" fill="#f1f5f9" text-anchor="start" font-weight="400">running processes, keys, network connections</text>
+<text x="1126" y="137" font-size="20" fill="#f87171" text-anchor="end" font-weight="400">lost at power-off</text>
+<rect x="50" y="175" width="1100" height="68" rx="12" fill="#111a33" stroke="#fbbf24" stroke-width="2"/>
+<text x="74" y="218" font-size="23" fill="#fbbf24" text-anchor="start" font-weight="700">2  Live system state</text>
+<text x="400" y="217" font-size="20" fill="#f1f5f9" text-anchor="start" font-weight="400">logged-in users, open files, temporary files</text>
+<text x="1126" y="217" font-size="20" fill="#fbbf24" text-anchor="end" font-weight="400">lost in minutes</text>
+<rect x="50" y="255" width="1100" height="68" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="74" y="298" font-size="23" fill="#4ade80" text-anchor="start" font-weight="700">3  Disk</text>
+<text x="400" y="297" font-size="20" fill="#f1f5f9" text-anchor="start" font-weight="400">files, deleted files, registry, browser history</text>
+<text x="1126" y="297" font-size="20" fill="#4ade80" text-anchor="end" font-weight="400">lasts, but gets overwritten</text>
+<rect x="50" y="335" width="1100" height="68" rx="12" fill="#111a33" stroke="#60a5fa" stroke-width="2"/>
+<text x="74" y="378" font-size="23" fill="#60a5fa" text-anchor="start" font-weight="700">4  Remote logs and backups</text>
+<text x="400" y="377" font-size="20" fill="#f1f5f9" text-anchor="start" font-weight="400">SIEM, firewall, cloud logs</text>
+<text x="1126" y="377" font-size="20" fill="#60a5fa" text-anchor="end" font-weight="400">lasts longest</text>
+<rect x="50" y="440" width="160" height="56" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="130" y="476" font-size="22" fill="#22d3ee" text-anchor="middle" font-weight="700">Collect</text>
+<path d="M212 468L234 468" stroke="#b6c2d6" stroke-width="3" fill="none" marker-end="url(#mb6c2d6)"/>
+<rect x="237" y="440" width="160" height="56" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="317" y="476" font-size="22" fill="#22d3ee" text-anchor="middle" font-weight="700">Hash</text>
+<path d="M399 468L421 468" stroke="#b6c2d6" stroke-width="3" fill="none" marker-end="url(#mb6c2d6)"/>
+<rect x="424" y="440" width="160" height="56" rx="12" fill="#111a33" stroke="#22d3ee" stroke-width="2"/>
+<text x="504" y="476" font-size="22" fill="#22d3ee" text-anchor="middle" font-weight="700">Copy</text>
+<path d="M586 468L608 468" stroke="#b6c2d6" stroke-width="3" fill="none" marker-end="url(#mb6c2d6)"/>
+<rect x="611" y="440" width="160" height="56" rx="12" fill="#111a33" stroke="#a78bfa" stroke-width="2"/>
+<text x="691" y="476" font-size="22" fill="#a78bfa" text-anchor="middle" font-weight="700">Analyse</text>
+<path d="M773 468L795 468" stroke="#b6c2d6" stroke-width="3" fill="none" marker-end="url(#mb6c2d6)"/>
+<rect x="798" y="440" width="160" height="56" rx="12" fill="#111a33" stroke="#a78bfa" stroke-width="2"/>
+<text x="878" y="476" font-size="22" fill="#a78bfa" text-anchor="middle" font-weight="700">Timeline</text>
+<path d="M960 468L982 468" stroke="#b6c2d6" stroke-width="3" fill="none" marker-end="url(#mb6c2d6)"/>
+<rect x="985" y="440" width="160" height="56" rx="12" fill="#111a33" stroke="#4ade80" stroke-width="2"/>
+<text x="1065" y="476" font-size="22" fill="#4ade80" text-anchor="middle" font-weight="700">Report</text>
+<text x="600" y="536" font-size="21" fill="#b6c2d6" text-anchor="middle" font-weight="400">Work on the copy. Matching hashes prove that the evidence did not change.</text>
+</svg>
